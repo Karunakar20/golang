@@ -2,8 +2,14 @@ package main
 // Executable packages – used to create runnable programs.
 // Library packages – used to provide reusable functionality to other packages.
 
-import "golang/variables"
-import "fmt"
+// import "golang/variables"
+// import "golang/condition"
+// import "golang/loops"
+import _"golang/data_structures"
+import _ "fmt"
+import _"golang/functions"
+
+import "golang/others"
 
 // Function	Purpose
 // fmt.Println()	Prints values with a newline
@@ -13,7 +19,14 @@ import "fmt"
 // fmt.Sprintf()	Returns formatted text as a string
 
 func main(){
-	fmt.Println("Hello, World!")
-	variables.PrintVariables()
-	
+	// fmt.Println("Hello, World!")
+	// variables.PrintVariables()
+	// condition.CheckCondition()
+	// condition.CheckSwitch()
+	// loops.Loops()
+	// data_structures.Arrays()
+	// data_structures.Maps()
+	// functions.Functions()
+	others.Pointers()
+
 }
